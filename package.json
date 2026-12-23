@@ -26,7 +26,7 @@
     "@sailshq/lodash": "^3.10.2",
     "chalk": "2.3.0",
     "rc": "1.2.8",
-    "semver": "7.5.2"
+    "semver": "7.8.6"
   },
   "devDependencies": {
     "fixture-stdout": "0.2.1",
